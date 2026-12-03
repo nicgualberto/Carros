@@ -14,3 +14,5 @@ db.sqlite3
 # Virtual environment
 .venv/
 venv/
+
+.vscode
