@@ -1,6 +1,6 @@
 # 🚗 Carros — Car Management & Resale System
 
-A web application for managing and reselling cars, developed while following the **Django Master** course by **[PyCodeBR](https://github.com/pycodebr)**. This repository documents my hands-on practice and learning progress with Django.
+Car management and resale project. An application created for educational purposes to broaden skills in web development and database administration — Django Master
 
 ---
 
